@@ -34,8 +34,7 @@
 | --- | --- | --- |
 | 📈 **Análise de dengue no Brasil** | Análise de 728 mil registros de casos em 5.243 municípios, com taxa de casos por 100 mil habitantes por estado | Python, Pandas, Seaborn |
 | 🏆 **GA Draft** | Portal de torneios online com inscrições, chaves, premiações e salas de draft em tempo real | Node.js, Express, Socket.IO, PostgreSQL |
-| 🛍️ **[Carol Modas](https://carolmodas.vercel.app)** | E-commerce de moda com carrinho, pedido pelo WhatsApp e painel para cadastrar produtos | HTML, CSS, JavaScript, Node.js |
-| 🖼️ **[FaceSkin](https://faces-png.vercel.app)** | Ferramenta que junta várias imagens em um único PNG, direto no navegador ([código](https://github.com/chichou1/FacesPNG)) | JavaScript, Canvas API |
+| 🛍️ **Carol Modas | E-commerce de moda com carrinho, pedido pelo WhatsApp e painel para cadastrar produtos | HTML, CSS, JavaScript, Node.js |
 
 ## 📚 Estudos
 
